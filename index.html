@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luminary — Intelligent Workflow Platform</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="templatemo-621-luminary-style.css">
+<!--
+TemplateMo 621 Luminary
+https://templatemo.com/tm-621-luminary
+-->
+</head>
+<body>
+
+<svg class="grain" width="100%" height="100%">
+  <filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="5" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  <rect width="100%" height="100%" filter="url(#n)"/>
+</svg>
+<div class="atmosphere"></div>
+
+<!-- Nav -->
+<nav class="top-nav" id="topNav">
+  <a href="#" class="nav-brand">Phovix<span>Platform</span></a>
+  <ul class="nav-links">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#pricing">Comparison</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#pricing" class="nav-cta">Get Started</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span class="toggle-bar"></span><span class="toggle-bar"></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-inner">
+    <div class="mobile-menu-links">
+      <a href="#" class="mobile-menu-link" data-index="01">Home</a>
+      <a href="#features" class="mobile-menu-link" data-index="02">Features</a>
+      <a href="#pricing" class="mobile-menu-link" data-index="03">Pricing</a>
+      <a href="#testimonials" class="mobile-menu-link" data-index="04">Testimonials</a>
+      <a href="#faq" class="mobile-menu-link" data-index="05">FAQ</a>
+      <a href="#cta" class="mobile-menu-link" data-index="06">Get Started</a>
+    </div>
+    <div class="mobile-menu-footer">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+</div>
+
+<!-- Side Panels -->
+<nav class="side-panel left" aria-label="Scroll indicators">
+  <span class="side-label">Scroll</span>
+  <div class="side-track"><div class="side-track-fill" id="leftTrack"></div></div>
+  <div class="side-dot active"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-readout" id="scrollPct">00</div>
+</nav>
+
+<nav class="side-panel right" aria-label="Status indicators">
+  <span class="side-label">GROUP1</span>
+  <div class="side-track"><div class="side-track-fill" id="rightTrack"></div></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot active"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-readout">MACINTOSH</div>
+</nav>
+
+<main class="main">
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-badge">
+      <div class="hero-badge-dot"></div>
+      <span>Phovix now in development</span>
+    </div>
+    <h1>Power<br><em>Beyond the Sun</em></h1>
+    <p class="hero-sub">
+      Built on the concept of luminescent energy conversion, Phovix explores a different approach to renewable energy by capturing ultraviolet light and converting it into usable electricity.
+    </p>
+    <div class="hero-ctas">
+      <a href="#pricing" class="btn-primary">Why Phovix?</a>
+      <a href="#features" class="btn-secondary">What's new?</a>
+    </div>
+    <div class="hero-metrics">
+      <div class="metric">
+        <div class="metric-value"><span class="counter" data-target="65%" data-decimals="1">0.0</span><span>%</span></div>
+        <div class="metric-label">Energy Utilization</div>
+      </div>
+      <div class="metric">
+        <div class="metric-value"><span class="counter" data-target="82.0%" data-decimals="0">0.0</span><span>%</span></div>
+        <div class="metric-label">Less Installation Area</div>
+      </div>
+      <div class="metric">
+        <div class="metric-value"><span class="counter" data-target="100%" data-decimals="0">0.0</span><span>%</span></div>
+        <div class="metric-label">Renewable and Sustainable</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ LOGO TICKER ═══ -->
+  <div class="logo-ticker reveal">
+    <div class="logo-ticker-label">The Key Ingredients</div>
+    <div class="ticker-track" id="tickerTrack">
+      <span class="ticker-item">Agricultural Waste</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Ultra Violet Light</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Photovoltaic Panel</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Luminescent Layer</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Agricultural Waste</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Ultra Violet Light</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Photovoltaic Panel</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Luminescent Layer</span><span class="ticker-dot"></span>
+      <!-- Duplicated for seamless loop -->
+      <span class="ticker-item">Agricultural Waste</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Ultra Violet Light</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Photovoltaic Panel</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Luminescent Layer</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Agricultural Waste</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Ultra Violet Light</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Photovoltaic Panel</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Luminescent Layer</span><span class="ticker-dot"></span>
+    </div>
+  </div>
+
+  <!-- ═══ FEATURES ═══ -->
+  <section class="section" id="features">
+
+  <div class="feature reveal">
+
+    <div class="feature-visual">
+      <iframe
+        width="100%"
+        height="315"
+        src="https://www.youtube.com/embed/oWRaKzDxaKk?rel=0"
+        title="Phovix Jingle Trailer"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="feature-content">
+      <div class="feature-number">01</div>
+
+      <p class="section-tag">What's New?</p>
+
+      <h2 class="section-title">
+        Check out our <strong>Jingle Trailer</strong>
+      </h2>
+
+      <p class="section-body">
+        Watch our jingle trailer and learn more about Phovix's innovative approach to renewable energy.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+  
+
+<div class="feature reverse reveal">
+
+  <div class="feature-visual">
+    <iframe
+      width="100%"
+      height="315"
+      src="https://www.youtube.com/embed/BXqiEWC_z08"
+      title="Phovix - Hikari ni Naru (Lyric Video) | Empowerment Technology"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <div class="feature-content">
+    <div class="feature-number">02</div>
+
+    <p class="section-tag">Non M/V Jingle</p>
+
+    <h2 class="section-title">
+      Listen to <strong>Hikari ni Naru</strong>
+    </h2>
+
+    <p class="section-body">
+      Listen to our Jingle, <strong>Hikari ni Naru</strong>. This version is audio-only and does not include the music video.
+    </p>
+  </div>
+
+</div>
+
+    <div class="feature reveal">
+      <div class="feature-visual">
+        <img src="images/LEAPHOTO.png" alt="Unified team workspace">
+      </div>
+      <div class="feature-content">
+        <div class="feature-number">03</div>
+        <p class="section-tag">Contact Us</p>
+        <h2 class="section-title">Follow <strong>our socials</strong></h2>
+        <p class="section-body">
+         Check out our social media platforms and be updated on our latest adjustments and testings.
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+  <div class="silk-divider reveal"></div>
+
+  <!-- ═══ PRICING ═══ -->
+  <section class="section section-center" id="pricing">
+    <p class="section-tag reveal">Why Phovix</p>
+    <h2 class="section-title reveal reveal-d1">See what sets <strong>Phovix apart</strong></h2>
+    <p class="section-body reveal reveal-d2">Compare conventional solar technology with Phovix across energy collection, installation, and design.</p>
+
+    <div class="pricing-toggle reveal reveal-d3">
+      <span class="pricing-toggle-label active" id="monthlyLabel">Traditional Solar Panels</span>
+      <div class="toggle-switch" id="pricingToggle" role="switch" aria-checked="false" tabindex="0"></div>
+      <span class="pricing-toggle-label" id="annualLabel">Contrast</span>
+      <span class="save-badge" id="saveBadge">with Phovix</span>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="pricing-card reveal reveal-d1">
+        <div class="pricing-badge">Popular</div>
+        <div class="pricing-tier"></div>
+        <div class="pricing-prices">
+          <div class="price-option monthly active">
+            <div>
+              <div class="price-label">Concept</div>
+              <div class="price-option-left">
+                <span class="price-currency"></span>
+                <span class="price-amount">Absorb</span>
+                <span class="price-period"></span>
+              </div>
+            </div>
+            <div class="price-yearly">(Applied)</div>
+          </div>
+          <div class="price-option annual">
+            <div>
+              <div class="price-label">Prototype</div>
+              <div class="price-option-left">
+                <span class="price-currency"></span>
+                <span class="price-amount">Luminescent</span>
+                <span class="price-period"></span>
+              </div>
+            </div>
+            <div class="price-yearly"></div>
+          </div>
+        </div>
+        <p class="pricing-desc">Embedded with fluorescent particles that guides toward the photovoltaic cells.</p>
+        <ul class="pricing-features">
+          <li>Transparent composite</li>
+          <li>Embedded fluorescent particles</li>
+          <li>Optical light guiding</li>
+          <li>Durable resin matrix</li>
+          <li>Compatible with PV cells</li>
+        </ul>
+        <a href="#" class="btn-secondary">Learn More</a>
+      </div>
+
+      <div class="pricing-card featured reveal reveal-d2">
+        <div class="pricing-badge">Key Feature</div>
+        <div class="pricing-tier">Comparison</div>
+        <div class="pricing-prices">
+          <div class="price-option monthly active">
+            <div>
+              <div class="price-label">Traditional</div>
+              <div class="price-option-left">
+                <span class="price-currency"></span>
+                <span class="price-amount">Dependent</span>
+                <span class="price-period"></span>
+              </div>
+            </div>
+            <div class="price-yearly"></div>
+          </div>
+          <div class="price-option annual">
+            <div>
+              <div class="price-label">Phovix</div>
+              <div class="price-option-left">
+                <span class="price-currency"></span>
+                <span class="price-amount">Utilization</span>
+                <span class="price-period"></span>
+              </div>
+            </div>
+            <div class="price-yearly"></div>
+          </div>
+        </div>
+        <p class="pricing-desc">Utilizes ultraviolet light instead of visible light to enhance photovoltaic efficiency.</p>
+        <ul class="pricing-features">
+          <li>Expanded light capture</li>
+          <li>Seamless integration</li>
+          <li>Space-efficient design</li>
+          <li>Transparent surfaces</li>
+          <li>Minimal footprint</li>
+          <li>Complements existing PV</li>
+        </ul>
+        <a href="#" class="btn-primary">Check Product</a>
+      </div>
+
+      <div class="pricing-card reveal reveal-d3">
+        <div class="pricing-badge">Popular</div>
+        <div class="pricing-tier">Application</div>
+        <div class="pricing-prices">
+          <div class="price-option monthly active">
+            <div>
+              <div class="price-label">Traditional</div>
+              <div class="price-option-left">
+                <span class="price-currency"></span>
+                <span class="price-amount">Installation</span>
+                <span class="price-period"></span>
+              </div>
+            </div>
+            <div class="price-yearly"></div>
+          </div>
+          <div class="price-option annual">
+            <div>
+              <div class="price-label">Phovix</div>
+              <div class="price-option-left">
+                <span class="price-currency"></span>
+                <span class="price-amount">Integration</span>
+                <span class="price-period"></span>
+              </div>
+            </div>
+            <div class="price-yearly"></div>
+          </div>
+        </div>
+        <p class="pricing-desc">From conventional installations, Phovix transforms it into architectural solutions.</p>
+        <ul class="pricing-features">
+          <li>Window panels</li>
+          <li>Glass façades</li>
+          <li>Built-in design</li>
+          <li>Existing surfaces</li>
+          <li>Clean appearance</li>
+          <li>Space-saving</li>
+          <li>Seamless fit</li>
+        </ul>
+        <a href="#" class="btn-secondary">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="silk-divider reveal"></div>
+
+  <!-- ═══ TESTIMONIALS ═══ -->
+  <section class="section section-center" id="testimonials">
+    <p class="section-tag reveal">testimonials</p>
+    <h2 class="section-title reveal reveal-d1">Trusted by professionals <strong>in the industry</strong></h2>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal reveal-d1">
+        <p class="testimonial-quote">"Phovix presents an interesting approach to renewable energy by making use of ultraviolet light. The concept is well-explained and demonstrates strong potential for future building applications."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">AA</div>
+          <div>
+            <div class="testimonial-name">Asia Aliser</div>
+            <div class="testimonial-role">Research Adviser</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-d2">
+        <p class="testimonial-quote">"The prototype clearly demonstrates the project's core idea. Its focus on building integration and sustainable design makes it a compelling Green ICT concept."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">DC</div>
+          <div>
+            <div class="testimonial-name">Jerric Dela Cruz</div>
+            <div class="testimonial-role">Green ICT Advocate</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-d3">
+        <p class="testimonial-quote">"What stands out is how naturally the concept fits into modern architecture. Rather than replacing existing systems, it explores a practical way to complement them."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">EM</div>
+          <div>
+            <div class="testimonial-name">Eurich Maglayuan</div>
+            <div class="testimonial-role">Civil Engineer, UP Diliman</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="silk-divider reveal"></div>
+
+  <!-- ═══ FAQ ═══ -->
+  <section class="section section-center" id="faq">
+    <p class="section-tag reveal">Frequently Asked</p>
+    <h2 class="section-title reveal reveal-d1">Questions we hear <strong>most often</strong></h2>
+
+    <div class="faq-list reveal reveal-d2">
+      <div class="faq-controls">
+        <button class="faq-toggle-all" id="faqToggleAll">Expand All</button>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Can Phovix work alongside existing solar panels?<span class="faq-icon"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Yes. Phovix is intended to complement conventional solar technologies rather than replace them, allowing both systems to contribute to renewable energy generation.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Does weather affect Phovix's performance?<span class="faq-icon"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Like most solar-based technologies, performance depends on available light. The concept explores the use of ultraviolet light, which can still be present even under some cloudy conditions, though output would still vary with weather.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">What are the limitations of the current concept??<span class="faq-icon"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">The current prototype is intended to demonstrate the concept rather than maximize performance. Further research is needed to improve energy efficiency, optimize the luminescent materials, and evaluate long-term durability before large-scale implementation becomes feasible.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Why hasn't this approach become mainstream?<span class="faq-icon"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Building-integrated solar technologies are still an emerging field. Challenges that we've seen like production costs, manufacturing complexity, and limited commercial adoption have slowed widespread implementation compared to conventional photovoltaic systems.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">What would a Version 2 look like?<span class="faq-icon"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Improved luminescent materials with higher energy conversion efficiency, greater transparency, enhanced durability, and a design better suited for integration into real-world windows and building facades. We're also exploring the incorporation of energy monitoring and smarter power management for practical use.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER CTA ═══ -->
+  <section class="footer-cta" id="cta">
+    <p class="section-tag reveal">Ready to Start?</p>
+    <h2 class="section-title reveal reveal-d1">Power<br><strong>Beyond the Sun</strong></h2>
+    <p class="section-body reveal reveal-d2" style="margin: 0 auto;">Check out the other sections of the website.</p>
+    <div class="footer-ctas reveal reveal-d3">
+      <a href="#" class="btn-primary">Take me up</a>
+      <a href="#" class="btn-secondary">About Us</a>
+    </div>
+
+    <div class="footer-bar reveal reveal-d4" style="margin-top: 80px;">
+      <div class="footer-brand">Phovix &mdash; 2026</div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Status</a>
+        <span class="footer-credit">Contact <a >(044) 919-0123</a></span>
+        <span class="footer-credit">Gmail <a >organicpvmatrix.ph@gmail.com</a></span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="templatemo-621-luminary-script.js"></script>
+</body>
+</html>
